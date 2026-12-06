@@ -77,9 +77,4 @@ Tori add your info
 
 Shana add your info? 
 
-
-*Section reserved for additional data sources and analytical outputs.*
-
-## 5. Cross-Source Comparison
-
-*Section reserved for the comparison and integration of findings across administrative, demographic, and online data sources.*
+## 5. Cross-Source Comparison???
