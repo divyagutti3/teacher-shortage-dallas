@@ -10,9 +10,9 @@ The outputs are intended to support comparisons across administrative, demograph
 |---|---|
 | `TEA_Census_Figures/` | Visualizations and geographic maps developed using TEA TAPR and U.S. Census data. |
 | `TEA_Census_Tables/` | Supporting analytical tables and calculated statistics. |
-| Facebook | Reserved for Facebook data analysis and visualizations. |
-| YouTube | Reserved for YouTube data analysis and visualizations. |
-| Additional Sources | Reserved for additional analytical outputs. |
+| Facebook | Facebook data analysis and visualizations. |
+| YouTube | YouTube data analysis and visualizations. |
+| Additional Sources | Additional analytical outputs. |
 
 ## 1. TEA and Census Analysis
 
@@ -67,13 +67,16 @@ The `TEA_Census_Tables/` directory contains the following analytical outputs.
 
 ## 2. Facebook Data Analysis
 
-*Section reserved for Facebook data visualizations, analytical outputs, and interpretation.*
+Aida add you info
 
 ## 3. YouTube Data Analysis
 
-*Section reserved for YouTube data visualizations, analytical outputs, and interpretation.*
+Tori add your info
 
 ## 4. Additional Data Sources
+
+Shana add your info? 
+
 
 *Section reserved for additional data sources and analytical outputs.*
 
