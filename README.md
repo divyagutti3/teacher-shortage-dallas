@@ -137,17 +137,7 @@ Repository consolidation and documentation are currently in progress. The availa
 
 ## AI Use Disclosure
 
-Generative AI tools, including Claude (Anthropic) and ChatGPT (OpenAI), were used throughout various stages of this research project. Their use included assistance with:
-
-- Developing, debugging, and refining R code for data collection, processing, analysis, and visualization.
-- Exploring alternative data sources, collection strategies, and analytical approaches.
-- Troubleshooting API requests, regular expressions, geographic identifiers, and data integration procedures.
-- Reviewing statistical outputs and identifying methodological limitations.
-- Developing research documentation, data dictionaries, and repository organization.
-- Drafting, editing, summarizing, and refining written content and presentation materials.
-- Reviewing grammar, clarity, citations, and APSA formatting.
-
-AI-assisted outputs were subject to author review, revision, and verification. The authors retained responsibility for research design, methodological decisions, interpretation of findings, and final written content.
+Generative AI tools, including Claude (Anthropic) and ChatGPT (OpenAI), were used throughout various stages of this research project. AI-assisted outputs were subject to author review, revision, and verification. The authors retained responsibility for research design, methodological decisions, interpretation of findings, and final written content.
 
 ## Data Sources and Resources
 
